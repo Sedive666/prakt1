@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Корзина — magage.ru{% endblock %}
+
+{% block content %}
+    <h1>Корзина</h1>
+    <p>Проверьте выбранные товары перед оформлением заказа.</p>
+
+    <table>
+        <tr>
+            <th>Товар</th>
+            <th>Размер</th>
+            <th>Количество</th>
+            <th>Цена</th>
+        </tr>
+        <tr>
+            <td>Nike Air Force 1</td>
+            <td>42</td>
+            <td>1</td>
+            <td>9 990 ₽</td>
+        </tr>
+        <tr>
+            <td>Nike Pegasus 40</td>
+            <td>43</td>
+            <td>1</td>
+            <td>11 990 ₽</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>Итого</strong></td>
+            <td><strong>21 980 ₽</strong></td>
+        </tr>
+    </table>
+
+    <a href="{% url 'products' %}" class="btn">Продолжить покупки</a>
+{% endblock %}
